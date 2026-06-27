@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1200" viewBox="0 0 1000 1200">
+ <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2e9e1"/><stop offset="1" stop-color="#cdb8ad"/></linearGradient><radialGradient id="pearl"><stop stop-color="#fffdf7"/><stop offset=".7" stop-color="#e5ddd4"/><stop offset="1" stop-color="#b9a9a0"/></radialGradient><filter id="s"><feGaussianBlur stdDeviation="22"/></filter></defs>
+ <rect width="1000" height="1200" fill="url(#bg)"/><path d="M-80 290C180 155 324 420 552 285s387-69 510 42v873H-80Z" fill="#e8ddd4" opacity=".83"/><path d="M0 780c220-178 418-123 622-38 165 69 265 38 378-18v476H0Z" fill="#d4bdb3" opacity=".42"/>
+ <ellipse cx="560" cy="750" rx="295" ry="112" fill="#806f68" opacity=".2" filter="url(#s)"/><ellipse cx="560" cy="692" rx="286" ry="126" fill="#f5f0e9"/><ellipse cx="560" cy="683" rx="229" ry="83" fill="#e3d8cf"/>
+ <path d="M457 335c31 115 41 203 68 310M665 324c-49 126-43 218-92 334" fill="none" stroke="#b29058" stroke-width="8"/><circle cx="529" cy="661" r="70" fill="url(#pearl)"/><circle cx="570" cy="674" r="59" fill="url(#pearl)"/><circle cx="505" cy="635" r="10" fill="#fff" opacity=".75"/><circle cx="552" cy="654" r="9" fill="#fff" opacity=".7"/>
+ <path d="M103 0v570c42 30 88 51 138 62" fill="none" stroke="#fff" stroke-width="80" opacity=".13"/><text x="70" y="1120" fill="#f7f0ea" font-family="serif" font-size="30" letter-spacing="12">LUMIÈRE</text>
+</svg>
