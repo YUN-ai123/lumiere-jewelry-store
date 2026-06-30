@@ -3,10 +3,17 @@ import { ProductBrowser } from "@/components/product-browser";
 import { getAllProducts } from "@/lib/commerce/products";
 import type { ProductCategory } from "@/types/product";
 
-export const metadata: Metadata = { title: "全部作品", description: "探索 LUMIÈRE 项链、耳环、戒指与手链。" };
+export const metadata: Metadata = { title: "All Jewelry", description: "Explore delicate necklaces, earrings, rings, and cuffs by LUMIÈRE." };
+
+const categoryMap: Record<string, ProductCategory> = {
+  necklaces: "项链",
+  earrings: "耳环",
+  rings: "戒指",
+  bracelets: "手链",
+};
 
 export default async function ProductsPage({ searchParams }: { searchParams: Promise<{ category?: string }> }) {
   const [products, query] = await Promise.all([getAllProducts(), searchParams]);
-  const valid = ["项链", "耳环", "戒指", "手链"].includes(query.category ?? "") ? query.category as ProductCategory : "全部";
-  return <div className="catalog-page"><header className="catalog-hero"><p className="eyebrow">THE COLLECTION</p><h1>留给日常的，<em>微小光芒</em></h1><p>天然珍珠、925 银与温柔金色。每一件，都为了被频繁佩戴。</p></header><ProductBrowser products={products} initialCategory={valid} /></div>;
+  const selectedCategory = categoryMap[query.category ?? ""] ?? "all";
+  return <div className="catalog-page"><header className="catalog-hero"><p className="eyebrow">THE COLLECTION</p><h1>Small objects,<br /><em>lasting light</em></h1><p>Freshwater pearls, sterling silver, and warm gold tones—each piece designed to be worn often.</p></header><ProductBrowser products={products} initialCategory={selectedCategory} /></div>;
 }

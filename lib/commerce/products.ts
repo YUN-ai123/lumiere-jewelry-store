@@ -9,5 +9,10 @@ export async function getNewProducts(limit = 4): Promise<Product[]> { return loc
 export async function getBestsellers(limit = 4): Promise<Product[]> { return localProducts.filter((product) => product.isBestseller).slice(0, limit); }
 
 export function formatMoney(money: Product["price"]): string {
-  return new Intl.NumberFormat("zh-CN", { style: "currency", currency: money.currencyCode, maximumFractionDigits: 0 }).format(money.amount);
+  return new Intl.NumberFormat("en-US", {
+    style: "currency",
+    currency: money.currencyCode,
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }).format(money.amount);
 }

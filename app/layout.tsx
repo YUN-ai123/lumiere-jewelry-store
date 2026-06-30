@@ -6,10 +6,10 @@ import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 
 export const metadata: Metadata = {
-  title: { default: "LUMIÈRE｜把光佩戴在身上", template: "%s｜LUMIÈRE" },
-  description: "为日常与值得纪念的时刻设计的女性饰品。天然珍珠、925 银与温柔金色。",
+  title: { default: "LUMIÈRE | Jewelry for Everyday Rituals", template: "%s | LUMIÈRE" },
+  description: "Delicate jewelry in freshwater pearls, sterling silver, and warm gold tones—made for everyday rituals, meaningful gifts, and moments worth keeping.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="zh-CN"><body><CartProvider><Header /><main>{children}</main><Footer /></CartProvider></body></html>;
+  return <html lang="en"><body><CartProvider><Header /><main>{children}</main><Footer /></CartProvider></body></html>;
 }

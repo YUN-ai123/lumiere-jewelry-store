@@ -2,7 +2,7 @@ export type ProductCategory = "项链" | "耳环" | "戒指" | "手链";
 
 export interface Money {
   amount: number;
-  currencyCode: "CNY";
+  currencyCode: "USD";
 }
 
 export interface Product {
