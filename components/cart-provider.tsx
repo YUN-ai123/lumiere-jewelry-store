@@ -103,7 +103,6 @@ export function useCart() {
 
 function CartDrawer() {
   const { items, isOpen, closeCart, updateQuantity, removeItem } = useCart();
-  const [checkoutNote, setCheckoutNote] = useState(false);
   const subtotal = items.reduce((sum, item) => sum + item.product.price.amount * item.quantity, 0);
 
   return (
@@ -133,8 +132,8 @@ function CartDrawer() {
         {items.length > 0 && <div className="cart-drawer__footer">
           <div className="subtotal"><span>Subtotal</span><strong>{formatMoney({ amount: subtotal, currencyCode: "USD" })}</strong></div>
           <p className="shipping-note">Free shipping over $75 · Duties may apply by destination</p>
-          <button className="button button--dark button--full" onClick={() => setCheckoutNote(true)}>Checkout</button>
-          {checkoutNote && <p className="checkout-note" role="status">Checkout integration is reserved for Shopify or Stripe.</p>}
+          <Link href="/checkout" onClick={closeCart} className="button button--dark button--full">Checkout coming soon</Link>
+          <p className="checkout-note">Secure checkout is being prepared. No payment will be collected.</p>
         </div>}
       </aside>
     </div>
