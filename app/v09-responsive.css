@@ -1,0 +1,14 @@
+/* V09: preserve the two-line editorial hero rhythm at compact desktop widths. */
+@media (min-width: 961px) and (max-width: 1039px) {
+  .hero__copy h1 {
+    font-size: clamp(66px, 6.65vw, 68px);
+    line-height: 0.92;
+    letter-spacing: -0.055em;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero__copy h1 {
+    line-height: 0.93;
+  }
+}
