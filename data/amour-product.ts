@@ -1,0 +1,27 @@
+import type { Product } from "@/types/product";
+
+export const amourProduct: Product = {
+  id: "gid://local/Product/007",
+  slug: "amour-shell-heart-pendant-necklace",
+  name: "Amour Shell Heart Pendant Necklace",
+  englishName: "AMOUR · SHELL HEART",
+  category: "项链",
+  description: "A delicate heart pendant necklace with a luminous shell-effect inlay, designed to add a soft romantic detail to everyday outfits.",
+  story: "A small heart, made for the moments that feel a little softer. The Amour Shell Heart Pendant Necklace pairs a warm gold-tone chain with a polished heart pendant and luminous shell-effect inlay. Choose the black shell finish for a quiet, modern mood, or the white shell finish for a softer, light-catching feel. Wear it with a simple knit, an open-collar shirt, or a slip dress when you want one small detail to make the whole look feel more intentional.",
+  price: { amount: 39.99, currencyCode: "USD" },
+  badge: "NEW",
+  images: ["/products/amour-shell-heart-pendant-necklace.png"],
+  material: "Gold-tone stainless steel with a shell-effect heart pendant. Available in black shell and white shell finishes.",
+  materialTag: "Gold-Tone Stainless Steel",
+  dimensions: "Designed to sit delicately near the collarbone. Exact chain length will be added once final measurements are confirmed.",
+  wearingScenes: ["Clean everyday necklines", "Open-collar shirts", "Slip dresses and date nights"],
+  giftFor: ["Birthdays", "Friendship gifts", "A reminder that someone is loved"],
+  care: ["Keep dry", "Avoid applying perfume or lotions directly to the piece", "Store separately in a soft pouch when not worn"],
+  shippingAndReturns: "Ships according to the store’s current Shipping policy. Eligible unworn returns follow the Returns page.",
+  isNew: true,
+  isBestseller: false,
+  color: "Black Shell / White Shell",
+  variants: ["Black Shell", "White Shell"],
+  seoTitle: "Amour Shell Heart Pendant Necklace | LUMIÈRE",
+  seoDescription: "A romantic gold-tone heart pendant necklace with black or white shell-effect inlay. Designed for everyday wear, gifting, and soft feminine styling.",
+};

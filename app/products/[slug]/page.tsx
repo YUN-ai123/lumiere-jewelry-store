@@ -12,7 +12,14 @@ import type { ProductCategory } from "@/types/product";
 const categoryLabels: Record<ProductCategory, string> = { "项链": "Necklaces", "耳环": "Earrings", "戒指": "Rings", "手链": "Bracelets" };
 
 export async function generateStaticParams() { return (await getAllProducts()).map((product) => ({ slug: product.slug })); }
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> { const product = await getProductBySlug((await params).slug); return product ? { title: product.name, description: product.description } : {}; }
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const product = await getProductBySlug((await params).slug);
+  if (!product) return {};
+  return {
+    title: product.seoTitle ? { absolute: product.seoTitle } : product.name,
+    description: product.seoDescription ?? product.description,
+  };
+}
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const product = await getProductBySlug((await params).slug);

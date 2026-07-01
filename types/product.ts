@@ -27,4 +27,7 @@ export interface Product {
   isNew: boolean;
   isBestseller: boolean;
   color: string;
+  variants?: string[];
+  seoTitle?: string;
+  seoDescription?: string;
 }

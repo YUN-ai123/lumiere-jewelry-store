@@ -1,6 +1,8 @@
 import type { Product } from "@/types/product";
+import { amourProduct } from "@/data/amour-product";
 
 export const products: Product[] = [
+  amourProduct,
   {
     id: "gid://local/Product/001",
     slug: "celeste-pearl-drop-earrings",
